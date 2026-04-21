@@ -1,0 +1,44 @@
+# === C++ Binaries & Build Objects ===
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.log
+CPP backend/process_monitor.exe
+CPP backend/process_monitor.obj
+
+# === Python Environment & Cache ===
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.pytest_cache/
+
+# === Project Data ===
+# We ignore the actual data files but keep the structure
+data/*.json
+data/*.log
+data/*.html
+data/*.png
+!data/.gitkeep
+
+# === Visual Studio & Build Artifacts ===
+.vs/
+Debug/
+Release/
+x64/
+x86/
+out/
+build/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# === IDE & OS Files ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
